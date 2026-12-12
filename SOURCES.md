@@ -1,0 +1,3 @@
+Phạm vi theo SPEC.txt của người học. Chưa có phân phối riêng của trường nên đề chỉ dùng luyện tập. Tin 1–16 là phạm vi dự kiến. Đồ thị là phần bổ sung.
+Tài liệu đối chiếu Tin học (không phải ma trận của trường người học) https://filethpt.hcm.edu.vn/data/doc/2024/thptnangkhieutdttnguyenthidinh/2024_5/13/tin-11-2324-yccd-chuyen-mon_135202410.pdf
+Floyd và chu trình âm https://cp-algorithms.com/graph/all-pair-shortest-path-floyd-warshall.htmlĐối chiếu theo từng môn và giới hạn nằm trong math.md, physics.md, chemistry.md, english.md, biology.md, informatics.md. Hình và dữ liệu minh họa do dự án biên soạn. KaTeX 0.16.22 kèm giấy phép trong src/vendor/LICENSE.

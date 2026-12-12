@@ -1,0 +1,2 @@
+const fs=require('node:fs'),path=require('node:path'),base=path.resolve('dist')
+require('node:http').createServer((r,s)=>{let p=path.resolve(base,'.'+(r.url==='/'?'/index.html':r.url.split('?')[0]));if(!p.startsWith(base+path.sep)||!fs.existsSync(p)||!fs.statSync(p).isFile()){s.writeHead(404);return s.end()}s.setHeader('Content-Type',({'js':'text/javascript','css':'text/css','html':'text/html'}[p.split('.').pop()]||'application/octet-stream')+'; charset=utf-8');fs.createReadStream(p).pipe(s)}).listen(8111,'127.0.0.1',()=>console.log('http://127.0.0.1:8111'))

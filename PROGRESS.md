@@ -1,0 +1,1 @@
+Đã hoàn thành bản chạy offline, dữ liệu sáu môn, ma trận, kiểm thử và ảnh chụp. 93 bài, 420 câu, 43 lab. Các mô-đun chính trong src, bản dùng ngay trong dist, kiểm thử trong tests. Không còn lỗi build đã biết. Còn giới hạn về thẩm định học thuật, mức chi tiết từng mô hình, chấm tự luận, sơ đồ kiến thức và SQL như ghi ở QA_REPORT.md.

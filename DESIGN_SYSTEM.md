@@ -1,0 +1,1 @@
+Nền giấy xám, mực xanh đen. Thanh bên cố định trên desktop, cuộn ngang trên màn hình nhỏ. Mỗi môn có màu, tên và ký hiệu riêng. Sử dụng SVG cho đường nét khoa học, số tabular, tiêu đề serif cho bài đọc. Điều khiển tập trung theo ngữ cảnh.

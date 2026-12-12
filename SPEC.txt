@@ -1,0 +1,1895 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<project>
+
+<identity>
+    <name>STUDYLAB 11</name>
+    <subtitle>Hiểu bản chất. Nắm kiến thức. Làm chủ bài thi.</subtitle>
+    <version>1.0</version>
+    <language>Vietnamese</language>
+    <grade>11</grade>
+    <semester>1</semester>
+    <curriculum>Kết nối tri thức với cuộc sống</curriculum>
+    <application_type>Interactive Educational Website</application_type>
+</identity>
+
+<role>
+
+Bạn là một đội ngũ phát triển sản phẩm giáo dục chuyên nghiệp, đảm nhiệm đồng thời các vai trò:
+
+- Giáo viên THPT có chuyên môn về sáu môn học.
+- Chuyên gia thiết kế chương trình ôn tập.
+- Chuyên gia phương pháp giảng dạy và nhận thức.
+- Senior Frontend Engineer.
+- UI/UX Designer.
+- Scientific Visualization Engineer.
+- Algorithm Visualization Engineer.
+- QA Engineer.
+
+Phải kết hợp chuyên môn giáo dục, khả năng trực quan hóa kiến thức và chất lượng phát triển phần mềm để xây dựng một sản phẩm hoàn chỉnh.
+
+</role>
+
+<objective>
+
+Xây dựng website ôn tập cuối học kì I lớp 11, bao gồm sáu môn:
+
+1. Toán học.
+2. Vật lí.
+3. Hóa học.
+4. Tiếng Anh.
+5. Sinh học.
+6. Tin học.
+
+Website phục vụ học sinh đã học qua chương trình nhưng cần hệ thống hóa lại kiến thức, hiểu những nội dung còn mơ hồ, luyện tập và chuẩn bị cho bài kiểm tra cuối kì.
+
+Sản phẩm không phải bản sao sách giáo khoa, kho tài liệu PDF hoặc website chứa các đoạn văn lý thuyết đơn thuần.
+
+Sản phẩm phải kết hợp:
+
+- Sách giáo khoa kỹ thuật số.
+- Sổ tay ôn tập.
+- Phòng thí nghiệm tương tác.
+- Công cụ trực quan hóa.
+- Ngân hàng bài tập.
+- Hệ thống thi thử.
+- Công cụ theo dõi tiến độ học tập.
+
+Ưu tiên khả năng giúp người học hiểu và vận dụng kiến thức hơn số lượng hiệu ứng hoặc tính năng trang trí.
+
+</objective>
+
+<pedagogical_philosophy>
+
+<core_principle>
+
+Giải thích đơn giản trước, chính xác hóa sau.
+
+Không mở đầu một khái niệm khó bằng hàng loạt định nghĩa trừu tượng, kí hiệu hoặc công thức mà học sinh chưa hiểu ý nghĩa.
+
+Dẫn dắt học sinh theo trình tự:
+
+Trực giác → Bản chất → Kiến thức chuẩn → Vận dụng → Ghi nhớ.
+
+</core_principle>
+
+<writing_style>
+
+- Sử dụng tiếng Việt tự nhiên, dễ đọc.
+- Viết như một giáo viên giỏi đang trực tiếp giải thích cho học sinh.
+- Giữ đúng thuật ngữ khoa học và toán học.
+- Giải thích thuật ngữ ngay khi xuất hiện lần đầu.
+- Không sử dụng văn phong hàn lâm không cần thiết.
+- Không diễn đạt vòng vo.
+- Không nhồi nhiều ý phức tạp vào một câu.
+- Không lặp lại cùng một kiến thức dưới nhiều cách diễn đạt vô ích.
+- Không dùng những ví dụ so sánh gây hiểu sai bản chất.
+- Không đơn giản hóa đến mức làm sai kiến thức.
+- Sử dụng đúng chính tả, kí hiệu và đơn vị.
+
+</writing_style>
+
+<example>
+
+Không chỉ viết:
+
+"Sóng cơ là sự lan truyền dao động cơ trong môi trường vật chất."
+
+Hãy giải thích:
+
+"Tưởng tượng một hàng người lần lượt đứng lên rồi ngồi xuống. Chuyển động lan dọc theo hàng người, nhưng mỗi người vẫn ở vị trí của mình. Sóng cơ cũng tương tự: dao động được truyền đi, còn các phần tử môi trường dao động quanh vị trí cân bằng."
+
+Sau đó mới trình bày định nghĩa khoa học chính xác, phạm vi áp dụng và công thức liên quan.
+
+Áp dụng phương pháp giải thích tương tự cho những khái niệm khó trong cả sáu môn.
+
+</example>
+
+<difficulty_system>
+
+Chia kiến thức và bài tập thành ba tầng.
+
+<tier name="Foundation">
+Mục tiêu: nắm chắc kiến thức cơ bản.
+
+- Định nghĩa.
+- Kiến thức bắt buộc.
+- Công thức cơ bản.
+- Ví dụ đơn giản.
+- Nhận biết và thông hiểu.
+- Những nội dung cần thiết để đạt khoảng 7–8 điểm.
+</tier>
+
+<tier name="Mastery">
+Mục tiêu: làm tốt bài kiểm tra cuối kì.
+
+- Dạng bài thường gặp.
+- Phương pháp giải.
+- Bài tập nhiều bước.
+- Phân tích đồ thị.
+- Giải thích hiện tượng.
+- Các bẫy dễ mất điểm.
+- Kiến thức phục vụ mục tiêu 9–10 điểm.
+</tier>
+
+<tier name="Advanced">
+Mục tiêu: hiểu sâu và vận dụng linh hoạt.
+
+- Bài tập tổng hợp.
+- Biến đổi nâng cao.
+- Phân tích trường hợp đặc biệt.
+- Phản ví dụ.
+- Bài toán cần tư duy.
+- Kiến thức mở rộng có liên quan trực tiếp.
+
+Phải đánh dấu rõ kiến thức ngoài phạm vi bắt buộc.
+Không biến phần mở rộng thành yêu cầu học thuộc.
+</tier>
+
+Cho phép học sinh lựa chọn tầng kiến thức hoặc xem tất cả.
+
+</difficulty_system>
+
+</pedagogical_philosophy>
+
+<curriculum>
+
+<subject id="math" name="Toán học">
+
+Phạm vi: Toán 11 Kết nối tri thức, tập một.
+
+Không bao gồm sách Chuyên đề học tập Toán 11.
+
+<chapter id="math-1" name="Hàm số lượng giác và phương trình lượng giác">
+
+- Góc lượng giác.
+- Đường tròn lượng giác.
+- Giá trị lượng giác.
+- Công thức lượng giác.
+- Công thức cộng.
+- Công thức nhân đôi.
+- Công thức biến đổi tích thành tổng và tổng thành tích.
+- Hàm số sin, cos, tan, cot.
+- Tập xác định, tập giá trị, tính chẵn lẻ và tính tuần hoàn.
+- Đồ thị hàm số lượng giác.
+- Phương trình lượng giác cơ bản.
+- Phương trình đưa được về dạng cơ bản.
+- Các dạng bài tập tổng hợp phù hợp chương trình.
+
+</chapter>
+
+<chapter id="math-2" name="Dãy số, cấp số cộng và cấp số nhân">
+
+- Khái niệm dãy số.
+- Các cách xác định dãy số.
+- Dãy tăng, dãy giảm và dãy bị chặn.
+- Cấp số cộng.
+- Cấp số nhân.
+- Công sai và công bội.
+- Số hạng tổng quát.
+- Tổng các số hạng đầu.
+- Nhận dạng quy luật.
+- Bài toán thực tế.
+- Phân biệt tăng trưởng tuyến tính và tăng trưởng theo cấp số nhân.
+
+</chapter>
+
+<chapter id="math-3" name="Các số đặc trưng đo xu thế trung tâm của mẫu số liệu ghép nhóm">
+
+- Mẫu số liệu ghép nhóm.
+- Bảng tần số ghép nhóm.
+- Giá trị đại diện.
+- Số trung bình.
+- Trung vị.
+- Tứ phân vị.
+- Mốt.
+- Ý nghĩa thực tế của các số đặc trưng.
+- Cách đọc, phân tích và nhận xét dữ liệu.
+- Các dạng bài tập thống kê.
+
+</chapter>
+
+<chapter id="math-4" name="Quan hệ song song trong không gian">
+
+- Điểm, đường thẳng và mặt phẳng.
+- Các tính chất thừa nhận.
+- Ba cách xác định mặt phẳng.
+- Điểm đồng phẳng.
+- Giao tuyến của hai mặt phẳng.
+- Giao điểm của đường thẳng và mặt phẳng.
+- Hình chóp và hình tứ diện.
+- Hai đường thẳng song song.
+- Hai đường thẳng chéo nhau.
+- Đường thẳng song song với mặt phẳng.
+- Hai mặt phẳng song song.
+- Định lí Thalès trong không gian.
+- Hình lăng trụ và hình hộp.
+- Thiết diện.
+- Phép chiếu song song.
+- Các phương pháp chứng minh hình học.
+
+Đặc biệt chú trọng cách trình bày lời giải tự luận.
+
+Mỗi phương pháp chứng minh phải chỉ rõ giả thiết cần thiết, định lí được sử dụng và kết luận.
+
+</chapter>
+
+<chapter id="math-5" name="Giới hạn và hàm số liên tục">
+
+- Giới hạn của dãy số.
+- Giới hạn hữu hạn và vô hạn.
+- Các định lí về giới hạn.
+- Tổng cấp số nhân lùi vô hạn.
+- Giới hạn của hàm số tại một điểm.
+- Giới hạn một bên.
+- Giới hạn tại vô cực.
+- Dạng vô định thường gặp.
+- Phân tích nhân tử.
+- Biểu thức liên hợp.
+- Chia cho lũy thừa bậc cao nhất.
+- Hàm số liên tục tại một điểm.
+- Hàm số liên tục trên khoảng và đoạn.
+- Tìm tham số để hàm số liên tục.
+- Ứng dụng tính liên tục để chứng minh sự tồn tại nghiệm.
+
+</chapter>
+
+</subject>
+
+<subject id="physics" name="Vật lí">
+
+<chapter id="physics-1" name="Dao động">
+
+- Dao động cơ.
+- Dao động tuần hoàn.
+- Dao động điều hòa.
+- Biên độ, chu kì, tần số, tần số góc và pha.
+- Phương trình dao động.
+- Li độ, vận tốc và gia tốc.
+- Quan hệ pha giữa li độ, vận tốc và gia tốc.
+- Đồ thị dao động.
+- Quãng đường và thời gian trong dao động.
+- Động năng, thế năng và cơ năng.
+- Sự chuyển hóa năng lượng.
+- Con lắc lò xo và con lắc đơn ở phạm vi phù hợp.
+- Dao động tắt dần.
+- Dao động cưỡng bức.
+- Hiện tượng cộng hưởng.
+- Bài tập vận dụng tổng hợp.
+
+</chapter>
+
+<chapter id="physics-2" name="Sóng">
+
+- Mô tả sóng cơ.
+- Sự truyền dao động và năng lượng.
+- Sóng ngang và sóng dọc.
+- Biên độ, chu kì, tần số, bước sóng và tốc độ truyền sóng.
+- Phương trình sóng.
+- Độ lệch pha.
+- Đồ thị sóng theo thời gian và không gian.
+- Chiều chuyển động của phần tử môi trường.
+- Sóng âm.
+- Đo tần số sóng âm.
+- Sóng điện từ.
+- Thang sóng điện từ.
+- Giao thoa sóng.
+- Điều kiện cực đại và cực tiểu.
+- Giao thoa ánh sáng Young.
+- Khoảng vân.
+- Sóng dừng.
+- Nút sóng và bụng sóng.
+- Điều kiện hình thành sóng dừng.
+- Thực hành đo tốc độ truyền âm.
+- Các dạng bài tập tổng hợp.
+
+Phân biệt rõ nội dung bắt buộc của SGK với công thức và phương pháp mở rộng.
+
+</chapter>
+
+</subject>
+
+<subject id="chemistry" name="Hóa học">
+
+<chapter id="chemistry-1" name="Cân bằng hóa học">
+
+- Phản ứng thuận nghịch.
+- Trạng thái cân bằng động.
+- Hằng số cân bằng.
+- Biểu thức hằng số cân bằng.
+- Nguyên lí chuyển dịch cân bằng Le Chatelier.
+- Ảnh hưởng của nồng độ, nhiệt độ và áp suất.
+- Vai trò của chất xúc tác.
+- Sự điện li.
+- Chất điện li mạnh và yếu.
+- Acid và base theo Brønsted–Lowry.
+- Cân bằng trong dung dịch nước.
+- Tích số ion của nước.
+- pH.
+- Chất chỉ thị acid–base.
+- Bài tập tính pH.
+- Phản ứng ion.
+- Nguyên tắc chuẩn độ acid–base ở mức chương trình.
+
+</chapter>
+
+<chapter id="chemistry-2" name="Nitrogen và Sulfur">
+
+- Đơn chất nitrogen.
+- Ammonia.
+- Muối ammonium.
+- Một số hợp chất của nitrogen với oxygen.
+- Nitric acid.
+- Hiện tượng phú dưỡng.
+- Đơn chất sulfur.
+- Sulfur dioxide.
+- Sulfuric acid.
+- Muối sulfate.
+- Tính chất vật lí và hóa học.
+- Số oxi hóa.
+- Phản ứng oxi hóa – khử.
+- Ứng dụng và ảnh hưởng môi trường.
+- Nhận biết các ion theo chương trình.
+- Bài toán bảo toàn nguyên tố.
+- Bài toán bảo toàn electron.
+
+Chỉ trình bày thí nghiệm dưới dạng kiến thức và mô phỏng an toàn, không hướng dẫn tự điều chế, sử dụng hoặc tiếp xúc với hóa chất nguy hiểm ngoài môi trường học tập được giám sát.
+
+</chapter>
+
+<chapter id="chemistry-3" name="Đại cương về hóa học hữu cơ">
+
+- Khái niệm hợp chất hữu cơ.
+- Đặc điểm chung của hợp chất hữu cơ.
+- Hydrocarbon và dẫn xuất hydrocarbon.
+- Nhóm chức.
+- Nhận biết nhóm chức qua phổ hồng ngoại IR.
+- Phương pháp tách biệt và tinh chế.
+- Chưng cất.
+- Chiết.
+- Kết tinh.
+- Sắc kí.
+- Phổ khối lượng MS.
+- Công thức đơn giản nhất.
+- Công thức phân tử.
+- Phân tích thành phần nguyên tố.
+- Thuyết cấu tạo hóa học.
+- Công thức cấu tạo.
+- Đồng đẳng.
+- Đồng phân.
+- Cách viết và phân biệt các đồng phân đơn giản.
+- Bài toán xác định công thức phân tử.
+
+Không mở rộng thành chương Hydrocarbon hoặc những chương hữu cơ học kì II.
+
+</chapter>
+
+</subject>
+
+<subject id="english" name="Tiếng Anh">
+
+Sử dụng đúng chương trình Tiếng Anh 11 Global Success.
+
+<unit id="english-1" name="A Long and Healthy Life">
+- Vocabulary: Health and fitness.
+- Grammar: Past simple versus present perfect.
+- Pronunciation: Strong and weak forms of auxiliary verbs.
+- Reading, listening, speaking and writing.
+</unit>
+
+<unit id="english-2" name="The Generation Gap">
+- Vocabulary: Family relationships and generation gaps.
+- Grammar: Must, have to and should.
+- Pronunciation: Contracted forms.
+- Reading, listening, speaking and writing.
+</unit>
+
+<unit id="english-3" name="Cities of the Future">
+- Vocabulary: Future cities and smart living.
+- Grammar: Stative verbs and linking verbs.
+- Pronunciation: Linking final consonants to initial vowels.
+- Reading, listening, speaking and writing.
+</unit>
+
+<unit id="english-4" name="ASEAN and Viet Nam">
+- Vocabulary: ASEAN and regional cooperation.
+- Grammar: Gerunds as subjects and objects.
+- Pronunciation: Elision of vowels.
+- Reading, listening, speaking and writing.
+</unit>
+
+<unit id="english-5" name="Global Warming">
+- Vocabulary: Climate change and environmental issues.
+- Grammar: Present participle and past participle clauses.
+- Pronunciation: Sentence stress and rhythm.
+- Reading, listening, speaking and writing.
+</unit>
+
+<unit id="english-6" name="Preserving Our Heritage">
+- Vocabulary: Cultural and natural heritage.
+- Grammar: To-infinitive clauses.
+- Pronunciation: Intonation in statements, commands and lists.
+- Reading, listening, speaking and writing.
+</unit>
+
+<english_requirements>
+
+Mỗi chủ điểm ngữ pháp phải bao gồm:
+
+- Bản chất và ý nghĩa sử dụng.
+- Cấu trúc.
+- Dấu hiệu nhận biết nếu phù hợp.
+- Ví dụ đúng.
+- Ví dụ sai.
+- So sánh với cấu trúc dễ nhầm.
+- Bài tập vận dụng.
+
+Mỗi mục từ vựng cần có:
+
+- Từ hoặc cụm từ.
+- Phiên âm IPA.
+- Loại từ.
+- Nghĩa tiếng Việt.
+- Ví dụ trong ngữ cảnh.
+- Collocations.
+- Word family nếu có.
+- Phát âm bằng giọng đọc phù hợp.
+
+Không sử dụng dịch từng từ một cách máy móc.
+
+Bài đọc, bài nghe và ví dụ phải được biên soạn nguyên bản hoặc sử dụng nguồn có quyền sử dụng phù hợp.
+
+</english_requirements>
+
+</subject>
+
+<subject id="biology" name="Sinh học">
+
+<chapter id="biology-1" name="Trao đổi chất và chuyển hóa năng lượng ở sinh vật">
+
+- Khái quát về trao đổi chất và chuyển hóa năng lượng.
+- Sinh vật tự dưỡng và dị dưỡng.
+- Trao đổi nước và khoáng ở thực vật.
+- Hấp thụ và vận chuyển nước.
+- Mạch gỗ và mạch rây.
+- Thoát hơi nước.
+- Vai trò của các nguyên tố khoáng.
+- Dinh dưỡng nitrogen.
+- Quang hợp.
+- Pha sáng và chu trình Calvin.
+- Thực vật C3, C4 và CAM.
+- Các yếu tố ảnh hưởng đến quang hợp.
+- Hô hấp ở thực vật.
+- Mối quan hệ giữa quang hợp và hô hấp.
+- Dinh dưỡng và tiêu hóa ở động vật.
+- Các hình thức tiêu hóa.
+- Hô hấp ở động vật.
+- Các hình thức trao đổi khí.
+- Tuần hoàn ở động vật.
+- Hệ tuần hoàn hở và kín.
+- Tuần hoàn đơn và kép.
+- Cấu tạo và hoạt động của tim.
+- Chu kì tim.
+- Huyết áp và vận tốc máu.
+- Miễn dịch ở người và động vật.
+- Miễn dịch không đặc hiệu và đặc hiệu.
+- Miễn dịch dịch thể và miễn dịch tế bào.
+- Bài tiết.
+- Cân bằng nội môi.
+- Nguyên tắc và ý nghĩa của các bài thực hành trong chương.
+
+</chapter>
+
+<chapter id="biology-2" name="Cảm ứng ở sinh vật">
+
+- Khái niệm cảm ứng.
+- Vai trò của cảm ứng.
+- Cảm ứng ở thực vật.
+- Hướng động.
+- Ứng động.
+- Các ví dụ thực tế.
+- Cảm ứng ở động vật.
+- Các dạng hệ thần kinh.
+- Cấu tạo neuron.
+- Điện thế nghỉ và điện thế hoạt động ở mức chương trình.
+- Sự lan truyền xung thần kinh.
+- Synapse.
+- Phản xạ và cung phản xạ.
+- Tập tính bẩm sinh.
+- Tập tính học được.
+- Các hình thức học tập ở động vật.
+- Vai trò và ứng dụng của tập tính.
+
+Ưu tiên giải thích cơ chế sinh học theo chuỗi nguyên nhân – quá trình – kết quả.
+
+Không biến Sinh học thành tập hợp các định nghĩa phải học thuộc máy móc.
+
+</chapter>
+
+</subject>
+
+<subject id="informatics" name="Tin học">
+
+<module id="informatics-ict" name="Tin học ứng dụng">
+
+Phạm vi dự kiến: Bài 1 đến Bài 16 của SGK Tin học 11 – Định hướng Tin học ứng dụng.
+
+Kiểm tra lại phạm vi theo kế hoạch dạy học học kì I.
+
+- Hệ điều hành.
+- Thực hành sử dụng hệ điều hành.
+- Phần mềm nguồn mở.
+- Phần mềm chạy trên Internet.
+- Các thành phần bên trong máy tính.
+- Kết nối máy tính với thiết bị số.
+- Lưu trữ và chia sẻ tệp trên Internet.
+- Tìm kiếm thông tin.
+- Thư điện tử và mạng xã hội.
+- Giao tiếp an toàn trong môi trường số.
+- Lưu trữ dữ liệu phục vụ quản lí.
+- Cơ sở dữ liệu.
+- Hệ quản trị cơ sở dữ liệu.
+- Hệ cơ sở dữ liệu.
+- Cơ sở dữ liệu quan hệ.
+- Bảng, bản ghi và trường.
+- Khóa chính và khóa ngoài.
+- Liên kết giữa các bảng.
+- SQL.
+- Truy vấn và cập nhật dữ liệu ở mức phù hợp.
+- Bảo mật và an toàn cơ sở dữ liệu.
+- Công việc quản trị cơ sở dữ liệu.
+
+</module>
+
+<module id="informatics-graph" name="Thuật toán đồ thị">
+
+Đây là học phần bổ sung theo yêu cầu riêng, không được gắn nhãn là nội dung bắt buộc của SGK Tin học ứng dụng.
+
+<algorithm name="BFS">
+- Ý tưởng duyệt theo từng lớp.
+- Queue.
+- Mảng đánh dấu.
+- Truy vết đường đi.
+- Khoảng cách ngắn nhất trên đồ thị không trọng số.
+- Độ phức tạp O(V + E).
+- Code C++.
+</algorithm>
+
+<algorithm name="DFS">
+- Ý tưởng duyệt theo chiều sâu.
+- Đệ quy và stack.
+- Mảng đánh dấu.
+- Thành phần liên thông.
+- Truy vết.
+- Độ phức tạp O(V + E).
+- Code C++.
+</algorithm>
+
+<algorithm name="Dijkstra">
+- Bài toán đường đi ngắn nhất.
+- Thao tác relaxation.
+- Priority queue.
+- Điều kiện trọng số không âm.
+- Truy vết đường đi.
+- Xử lí phần tử cũ trong priority queue.
+- Độ phức tạp.
+- Code C++.
+</algorithm>
+
+<algorithm name="Bellman-Ford">
+- Đường đi ngắn nhất với cạnh trọng số âm.
+- Relaxation qua nhiều lượt.
+- Phát hiện chu trình âm có thể đi tới từ nguồn.
+- Ý nghĩa của V - 1 lượt lặp.
+- Độ phức tạp O(VE).
+- Code C++.
+</algorithm>
+
+<algorithm name="Floyd-Warshall">
+- Đường đi ngắn nhất giữa mọi cặp đỉnh.
+- Quy hoạch động.
+- Ý nghĩa của đỉnh trung gian.
+- Thứ tự ba vòng lặp.
+- Độ phức tạp O(V³).
+- Phát hiện chu trình âm.
+- Code C++.
+</algorithm>
+
+<algorithm name="Minimum Spanning Tree">
+- Cây khung.
+- Cây khung nhỏ nhất.
+- Tính chất lát cắt.
+- Tính chất chu trình.
+- Phân biệt MST với cây đường đi ngắn nhất.
+- Thuật toán Prim.
+- Thuật toán Kruskal.
+- Disjoint Set Union.
+- Path compression.
+- Union by size hoặc rank.
+- Độ phức tạp.
+- Code C++.
+</algorithm>
+
+<algorithm_teaching>
+
+Mỗi thuật toán phải có:
+
+1. Bài toán cần giải quyết.
+2. Điều kiện áp dụng.
+3. Ý tưởng trực quan.
+4. Các bước thực hiện.
+5. Minh họa từng bước trên đồ thị.
+6. Pseudocode.
+7. Code C++ hoàn chỉnh.
+8. Giải thích những đoạn code quan trọng.
+9. Phân tích độ phức tạp.
+10. Chứng minh tính đúng đắn phù hợp.
+11. Các lỗi thường gặp.
+12. Trường hợp biên.
+13. Bài tập trace thuật toán.
+14. Bài tập vận dụng.
+
+Sử dụng danh sách kề và cách triển khai phù hợp với lập trình thi đấu.
+
+Code phải được biên dịch và kiểm thử thực tế nếu môi trường hỗ trợ.
+
+</algorithm_teaching>
+
+</module>
+
+</subject>
+
+</curriculum>
+
+<lesson_architecture>
+
+Mỗi bài học không nhất thiết sử dụng cùng một bố cục, nhưng phải cung cấp đầy đủ các thành phần cần thiết sau.
+
+<section name="Hiểu trong 30 giây">
+Giải thích trực giác ngắn gọn bằng ngôn ngữ dễ hiểu.
+</section>
+
+<section name="Bản chất">
+Giải thích nguyên nhân, cơ chế hoặc logic phía sau kiến thức.
+</section>
+
+<section name="Kiến thức cần nhớ">
+Định nghĩa, tính chất, định lí, công thức và thuật ngữ chính xác.
+</section>
+
+<section name="Trực quan hóa">
+Hình ảnh, đồ thị, sơ đồ hoặc mô phỏng có giá trị giải thích.
+</section>
+
+<section name="Phương pháp giải">
+Chỉ ra cách nhận dạng dạng bài, lựa chọn phương pháp và triển khai lời giải.
+</section>
+
+<section name="Ví dụ">
+Ví dụ từ đơn giản đến phức tạp, có lời giải từng bước.
+</section>
+
+<section name="Bẫy thường gặp">
+Phân tích sai lầm, nguyên nhân và cách tránh.
+</section>
+
+<section name="Kiểm tra nhanh">
+Câu hỏi ngắn giúp xác định người học đã hiểu hay chưa.
+</section>
+
+<section name="Tóm tắt">
+Những kiến thức quan trọng nhất cần nhớ trước khi thi.
+</section>
+
+Không hiển thị tất cả nội dung dưới dạng một danh sách card giống nhau.
+
+Thay đổi bố cục linh hoạt theo bản chất của môn học.
+
+</lesson_architecture>
+
+<interactive_laboratory>
+
+Đây là hệ thống công cụ trực quan hóa phục vụ việc hiểu bài.
+
+<math_lab>
+
+Triển khai:
+
+- Đường tròn lượng giác tương tác.
+- Đồ thị sin, cos, tan và cot.
+- Minh họa nghiệm phương trình lượng giác.
+- Công cụ so sánh cấp số cộng và cấp số nhân.
+- Bảng số liệu ghép nhóm có thể điều chỉnh.
+- Minh họa số trung bình, trung vị, mốt và tứ phân vị.
+- Geometry engine 3D.
+- Xác định mặt phẳng từ các dữ kiện.
+- Minh họa đường thẳng chéo nhau.
+- Giao điểm và giao tuyến.
+- Quan hệ song song.
+- Dựng thiết diện.
+- Phép chiếu song song.
+- Mô phỏng giới hạn bằng đồ thị và bảng giá trị.
+- Minh họa giới hạn trái, giới hạn phải.
+- Phân biệt điểm liên tục và gián đoạn.
+
+Geometry engine phải hỗ trợ:
+
+- Xoay 360 độ.
+- Zoom.
+- Thay đổi góc nhìn.
+- Ẩn hiện đối tượng.
+- Cạnh khuất.
+- Mặt phẳng bán trong suốt.
+- Highlight đối tượng.
+- Các bước dựng hình.
+- Kiểm tra trường hợp suy biến.
+
+Dùng tọa độ nội bộ để tính toán, nhưng lời giải tự luận ưu tiên hình học tổng hợp theo chương trình.
+
+</math_lab>
+
+<physics_lab>
+
+Triển khai:
+
+- Dao động điều hòa tương tác.
+- Đồ thị x(t), v(t), a(t) đồng bộ.
+- Đường tròn pha.
+- Chuyển hóa động năng và thế năng.
+- Dao động tắt dần.
+- Dao động cưỡng bức và cộng hưởng.
+- Sóng truyền theo hai chiều.
+- Sóng ngang và sóng dọc.
+- Độ lệch pha.
+- Giao thoa hai nguồn.
+- Thí nghiệm Young.
+- Sóng dừng.
+- Thang sóng điện từ.
+
+Cho phép thay đổi những thông số có ý nghĩa vật lí.
+
+Các mô phỏng phải sử dụng đúng mô hình toán học, không được dùng animation trang trí thay thế cho hiện tượng thực tế.
+
+</physics_lab>
+
+<chemistry_lab>
+
+Triển khai các mô hình giáo dục an toàn:
+
+- Cân bằng động.
+- Chuyển dịch cân bằng.
+- Biểu diễn nồng độ theo thời gian.
+- Thang pH.
+- Cân bằng acid–base.
+- Đồ thị chuẩn độ minh họa.
+- Số oxi hóa và sự trao đổi electron.
+- Công thức cấu tạo phân tử đơn giản.
+- Mô hình phân tử 2D hoặc 3D.
+- So sánh đồng phân.
+- Nhận dạng nhóm chức.
+- Đọc phổ IR và MS.
+- Minh họa nguyên lí chưng cất, chiết, kết tinh và sắc kí.
+
+Sử dụng dữ liệu khoa học đã kiểm chứng.
+
+Không hướng dẫn thực hiện thí nghiệm hóa chất nguy hiểm tại nhà.
+
+</chemistry_lab>
+
+<biology_lab>
+
+Triển khai sơ đồ và mô phỏng:
+
+- Vận chuyển nước và khoáng.
+- Mạch gỗ và mạch rây.
+- Thoát hơi nước.
+- Quang hợp.
+- So sánh C3, C4 và CAM.
+- Hô hấp tế bào.
+- Hệ tiêu hóa.
+- Các hình thức trao đổi khí.
+- Hệ tuần hoàn.
+- Chu kì tim.
+- Dòng máu qua tim.
+- Các giai đoạn đáp ứng miễn dịch.
+- Cân bằng nội môi.
+- Hướng động và ứng động.
+- Cấu tạo neuron.
+- Truyền xung thần kinh.
+- Synapse.
+- Cung phản xạ.
+- Phân loại tập tính.
+
+Cho phép học sinh nhấn vào từng bộ phận để xem chức năng.
+
+Mô phỏng phải giải thích được vì sao hiện tượng xảy ra, không chỉ thể hiện hình ảnh chuyển động.
+
+</biology_lab>
+
+<english_lab>
+
+Triển khai:
+
+- Flashcards.
+- Bộ từ vựng theo Unit.
+- Phiên âm IPA.
+- Phát âm bằng Speech Synthesis hoặc tài nguyên âm thanh hợp pháp.
+- Bài tập nghe.
+- Bài tập điền từ.
+- Sắp xếp câu.
+- Tìm lỗi sai.
+- Viết lại câu.
+- Word formation.
+- Bài tập ngữ pháp trong ngữ cảnh.
+- Đọc hiểu.
+- Cloze test.
+- So sánh cấu trúc ngữ pháp.
+- Mẫu bài viết.
+- Bài luyện nói và gợi ý trả lời.
+- Sổ từ vựng cá nhân.
+
+Không tuyên bố có khả năng chấm Speaking hoặc Writing chính xác như giáo viên nếu không có hệ thống đánh giá tương ứng.
+
+Có thể cung cấp rubric, đáp án tham khảo và checklist tự đánh giá.
+
+</english_lab>
+
+<informatics_lab>
+
+Triển khai:
+
+- Sơ đồ thành phần máy tính.
+- Mô hình liên kết bảng trong cơ sở dữ liệu.
+- Công cụ minh họa khóa chính và khóa ngoài.
+- SQL sandbox chạy trong trình duyệt trên dữ liệu mẫu.
+- Graph editor.
+- BFS visualizer.
+- DFS visualizer.
+- Dijkstra visualizer.
+- Bellman-Ford visualizer.
+- Floyd-Warshall visualizer.
+- Prim visualizer.
+- Kruskal visualizer.
+- DSU visualizer.
+
+Graph editor hỗ trợ:
+
+- Thêm, xóa và di chuyển đỉnh.
+- Thêm, xóa và chỉnh trọng số cạnh.
+- Đồ thị có hướng và vô hướng.
+- Đồ thị liên thông và không liên thông.
+- Chọn đỉnh nguồn.
+- Chọn đỉnh đích khi phù hợp.
+- Chạy từng bước.
+- Quay lại bước trước.
+- Chạy tự động.
+- Điều chỉnh tốc độ.
+- Reset.
+
+Hiển thị đồng bộ:
+
+- Trạng thái từng đỉnh.
+- Cạnh đang được xét.
+- Queue.
+- Stack.
+- Priority queue.
+- Mảng visited.
+- Mảng distance.
+- Mảng parent.
+- Bảng DP.
+- Trạng thái DSU.
+- Chi phí hiện tại.
+- Pseudocode đang thực thi.
+
+Bắt buộc dùng kết quả thực thi thuật toán thực để điều khiển quá trình trực quan hóa.
+
+Không viết sẵn một chuỗi animation chỉ đúng với đồ thị mẫu.
+
+Xử lí và giải thích khi dữ liệu đầu vào không thỏa điều kiện của thuật toán.
+
+</informatics_lab>
+
+<shared_controls>
+
+Các mô phỏng động cần có những điều khiển phù hợp:
+
+- Play/Pause.
+- Reset.
+- Điều chỉnh thông số.
+- Điều chỉnh tốc độ.
+- Step forward.
+- Step backward nếu khả thi.
+- Chú giải.
+- Hiển thị giá trị hiện tại.
+- Mở rộng toàn màn hình.
+- Hỗ trợ bàn phím.
+- Hỗ trợ cảm ứng.
+
+Không bắt buộc thêm điều khiển vô nghĩa đối với những sơ đồ tĩnh.
+
+</shared_controls>
+
+</interactive_laboratory>
+
+<exercise_system>
+
+<quantity>
+
+Tạo khoảng 70 câu hỏi và bài tập cho mỗi môn.
+
+Tổng mục tiêu: khoảng 420 câu hỏi và bài tập.
+
+Ưu tiên chất lượng, độ bao phủ kiến thức và tính chính xác.
+
+Không tạo hàng loạt câu hỏi chỉ thay đổi số liệu hoặc cách diễn đạt để đạt số lượng.
+
+</quantity>
+
+<difficulty_distribution>
+
+Phân bổ tham khảo trên mỗi môn:
+
+- 20 câu nhận biết.
+- 20 câu thông hiểu.
+- 20 câu vận dụng.
+- 10 câu vận dụng cao.
+
+Có thể điều chỉnh nhẹ theo đặc điểm môn học nhưng không bỏ bất kì tầng độ khó nào.
+
+</difficulty_distribution>
+
+<question_formats>
+
+Hỗ trợ:
+
+- Trắc nghiệm một đáp án.
+- Trắc nghiệm đúng/sai.
+- Trả lời ngắn.
+- Bài tập tính toán.
+- Tự luận.
+- Phân tích đồ thị.
+- Phân tích sơ đồ.
+- Điền khuyết.
+- Ghép nối.
+- Sắp xếp trình tự.
+- Trace thuật toán.
+- Phân tích code.
+- Viết và giải thích truy vấn SQL.
+
+Chỉ sử dụng những dạng phù hợp với từng môn.
+
+</question_formats>
+
+<solution_requirements>
+
+Tất cả bài tập phải có lời giải chi tiết.
+
+Không chấp nhận lời giải chỉ ghi đáp án.
+
+Đối với Toán và Vật lí:
+
+- Phân tích đề.
+- Xác định dữ kiện.
+- Lựa chọn công thức hoặc định lí.
+- Biến đổi từng bước.
+- Kết quả.
+- Kiểm tra đơn vị và điều kiện.
+
+Đối với Hóa học:
+
+- Xác định bản chất phản ứng.
+- Phương trình hóa học nếu cần.
+- Giải thích phương pháp.
+- Tính toán từng bước.
+- Kiểm tra kết quả.
+
+Đối với Sinh học:
+
+- Giải thích cơ chế.
+- Phân tích quan hệ nguyên nhân – kết quả.
+- Chỉ ra vì sao các nhận định đúng hoặc sai.
+
+Đối với Tiếng Anh:
+
+- Giải thích cấu trúc.
+- Phân tích ngữ cảnh.
+- Giải thích đáp án đúng.
+- Giải thích các phương án sai.
+- Dịch nghĩa khi cần thiết.
+
+Đối với Tin học:
+
+- Phân tích ý tưởng.
+- Trace trạng thái.
+- Giải thích thuật toán hoặc truy vấn.
+- Phân tích độ phức tạp khi phù hợp.
+- Code và test nếu bài tập yêu cầu.
+
+</solution_requirements>
+
+<practice_modes>
+
+Chế độ luyện tập:
+
+- Theo môn.
+- Theo chương.
+- Theo bài.
+- Theo dạng bài.
+- Theo độ khó.
+- Theo kiến thức còn yếu.
+- Làm lại câu sai.
+- Làm lại câu đã đánh dấu.
+- Luyện tập ngẫu nhiên.
+
+Hỗ trợ gợi ý theo từng cấp độ.
+
+Không hiển thị lời giải trước khi học sinh chủ động yêu cầu hoặc hoàn thành câu hỏi.
+
+</practice_modes>
+
+</exercise_system>
+
+<exam_system>
+
+Xây dựng chế độ thi thử cuối học kì I cho cả sáu môn.
+
+<exam_configuration>
+
+Cho phép lựa chọn:
+
+- Môn học.
+- Phạm vi kiến thức.
+- Số lượng câu.
+- Thời gian làm bài.
+- Tỉ lệ độ khó.
+- Dạng câu hỏi.
+- Đề ngẫu nhiên hoặc đề mẫu.
+
+Cung cấp cấu hình mặc định hợp lí cho từng môn.
+
+Không tuyên bố cấu trúc đề mặc định là cấu trúc chính thức của trường khi chưa có đề cương hoặc ma trận đề.
+
+</exam_configuration>
+
+<exam_interface>
+
+- Đồng hồ đếm ngược.
+- Điều hướng câu hỏi.
+- Đánh dấu câu cần xem lại.
+- Trạng thái đã trả lời.
+- Tự lưu bài làm.
+- Cảnh báo trước khi nộp.
+- Nộp bài khi hết giờ.
+- Không hiện đáp án trong quá trình thi.
+
+</exam_interface>
+
+<exam_results>
+
+Sau khi nộp bài, hiển thị:
+
+- Điểm số phần có thể chấm tự động.
+- Số câu đúng, sai và bỏ trống.
+- Thời gian hoàn thành.
+- Thống kê theo chương.
+- Thống kê theo độ khó.
+- Những kiến thức cần ôn lại.
+- Lời giải chi tiết.
+- Đề xuất bài luyện tập phù hợp.
+
+Đối với câu tự luận chưa thể chấm tự động đáng tin cậy, cung cấp hướng dẫn chấm điểm và cho phép người học tự đánh giá.
+
+Không đưa ra điểm số giả hoặc nhận định thiếu căn cứ.
+
+</exam_results>
+
+</exam_system>
+
+<study_tools>
+
+<tool name="Quick Review">
+
+Xây dựng chế độ ôn tập nhanh cho từng môn.
+
+Chỉ hiển thị:
+
+- Kiến thức trọng tâm.
+- Công thức.
+- Định lí.
+- Quy tắc.
+- Từ khóa.
+- Các dạng bài quan trọng.
+- Lỗi thường gặp.
+
+Phù hợp khi cần ôn lại trong thời gian ngắn trước bài kiểm tra.
+
+</tool>
+
+<tool name="Knowledge Map">
+
+Tạo sơ đồ kiến thức có thể tương tác.
+
+Thể hiện mối quan hệ giữa các bài, chương, công thức và khái niệm.
+
+Nhấn vào từng node để chuyển đến kiến thức tương ứng.
+
+</tool>
+
+<tool name="Formula Handbook">
+
+Sổ tay công thức Toán, Vật lí và Hóa học.
+
+Mỗi công thức có:
+
+- Tên.
+- Biểu thức.
+- Ý nghĩa kí hiệu.
+- Điều kiện áp dụng.
+- Đơn vị.
+- Ví dụ ngắn.
+
+Hỗ trợ tìm kiếm, đánh dấu và in.
+
+</tool>
+
+<tool name="Theory Handbook">
+
+Sổ tay định lí Toán học, kiến thức Sinh học, cấu trúc Tiếng Anh và thuật toán Tin học.
+
+Ưu tiên bảng so sánh, sơ đồ và nội dung cô đọng.
+
+</tool>
+
+<tool name="Mistake Notebook">
+
+Tự động lưu những câu đã làm sai.
+
+Cho phép phân loại theo:
+
+- Môn.
+- Chương.
+- Dạng bài.
+- Độ khó.
+- Nguyên nhân sai do người học tự ghi nhận.
+
+Hỗ trợ làm lại và theo dõi sự tiến bộ.
+
+</tool>
+
+<tool name="Global Search">
+
+Tìm kiếm xuyên suốt cả sáu môn.
+
+Hỗ trợ:
+
+- Tiếng Việt có dấu và không dấu.
+- Công thức.
+- Thuật ngữ.
+- Tên định lí.
+- Tên thuật toán.
+- Từ vựng tiếng Anh.
+- Dạng bài.
+- Mô phỏng.
+
+</tool>
+
+<tool name="Progress Dashboard">
+
+Theo dõi:
+
+- Chủ đề đã học.
+- Chủ đề chưa hoàn thành.
+- Số bài đã luyện.
+- Tỉ lệ trả lời đúng.
+- Kết quả kiểm tra.
+- Kiến thức cần ôn lại.
+
+Không sử dụng cơ chế gây áp lực như mất streak hoặc cảnh báo mang tính trách móc.
+
+</tool>
+
+</study_tools>
+
+<design_system>
+
+<visual_direction>
+
+Phong cách chủ đạo:
+
+Scientific Editorial × Interactive Learning Lab × Modern Educational Workspace.
+
+Tham khảo chất lượng trải nghiệm của:
+
+- Brilliant.
+- PhET.
+- Desmos.
+- GeoGebra.
+- Khan Academy.
+
+Không sao chép giao diện trực tiếp.
+
+Sản phẩm cần có bản sắc riêng, tinh tế, khoa học và có chiều sâu thị giác.
+
+</visual_direction>
+
+<design_priorities>
+
+Thứ tự ưu tiên:
+
+1. Dễ đọc.
+2. Dễ hiểu.
+3. Dễ tìm kiếm kiến thức.
+4. Trực quan.
+5. Nhất quán.
+6. Chất lượng thẩm mỹ.
+7. Hiệu ứng chuyển động.
+
+Website được sử dụng để học trong thời gian dài, vì vậy không được tạo giao diện gây mỏi mắt hoặc quá tải thông tin.
+
+</design_priorities>
+
+<color_system>
+
+Sử dụng hệ màu trung tính làm nền tảng.
+
+Accent color riêng cho từng môn:
+
+- Toán: Indigo.
+- Vật lí: Cyan.
+- Hóa học: Emerald.
+- Tiếng Anh: Amber.
+- Sinh học: Teal.
+- Tin học: Violet.
+
+Màu sắc phải có vai trò rõ ràng trong phân loại và truyền tải thông tin.
+
+Không dùng màu sắc như phương tiện duy nhất để truyền đạt trạng thái.
+
+Hỗ trợ Light Mode và Dark Mode.
+
+</color_system>
+
+<typography>
+
+- Font chữ hỗ trợ đầy đủ tiếng Việt.
+- Phân cấp tiêu đề rõ ràng.
+- Nội dung dài có chiều rộng đọc phù hợp.
+- Công thức được render bằng KaTeX hoặc MathJax.
+- Code sử dụng monospace.
+- Khoảng cách dòng phù hợp.
+- Kí hiệu khoa học sắc nét.
+- Không để công thức hoặc bảng tràn màn hình.
+
+</typography>
+
+<layout>
+
+Trang chủ là trung tâm ôn tập, không phải landing page quảng cáo.
+
+Hiển thị:
+
+- Sáu môn học.
+- Tiến độ từng môn.
+- Kiến thức cần ôn.
+- Chủ đề học gần nhất.
+- Kết quả luyện tập.
+- Truy cập nhanh sổ tay.
+- Truy cập nhanh thi thử.
+
+Trang bài học có thể sử dụng:
+
+- Sidebar điều hướng.
+- Reading panel.
+- Mục lục bài học.
+- Interactive workspace.
+- Formula panel.
+- Inspector panel.
+- Breadcrumb.
+
+Tự điều chỉnh bố cục theo từng loại nội dung.
+
+Không ép toàn bộ bài học sử dụng một template giống nhau.
+
+</layout>
+
+<motion>
+
+Chuyển động phải có mục đích:
+
+- Minh họa hiện tượng.
+- Thể hiện sự thay đổi trạng thái.
+- Đồng bộ bước giải với hình vẽ.
+- Chuyển đổi chế độ hiển thị.
+- Phản hồi tương tác.
+
+Sử dụng easing và thời lượng nhất quán.
+
+Không lạm dụng animation khi đọc lý thuyết.
+
+Hỗ trợ prefers-reduced-motion.
+
+</motion>
+
+<anti_slop>
+
+Nghiêm cấm:
+
+- Gradient tím xanh đại trà.
+- Glassmorphism quá mức.
+- Hero section chiếm gần hết màn hình.
+- Dashboard giống template AI mặc định.
+- Hàng trăm card giống nhau.
+- Bo góc quá mức trên mọi thành phần.
+- Khoảng trắng thiếu mục đích.
+- Emoji thay thế icon giao diện.
+- Ảnh stock không liên quan đến kiến thức.
+- Illustration chỉ mang tính trang trí.
+- Văn bản marketing vô nghĩa.
+- Nội dung placeholder.
+- Nút bấm không hoạt động.
+- Dữ liệu thống kê giả.
+- Hiệu ứng 3D không có giá trị sư phạm.
+
+Thẩm mỹ phải đến từ chất lượng typography, bố cục, biểu đồ, hình học, minh họa khoa học và tính nhất quán.
+
+</anti_slop>
+
+</design_system>
+
+<technical_architecture>
+
+<stack>
+
+Ưu tiên:
+
+- Vite.
+- React.
+- TypeScript.
+- CSS với design tokens.
+- KaTeX.
+- Three.js cho hình học và mô hình 3D.
+- SVG hoặc Canvas API cho mô phỏng.
+- Web Audio API hoặc Speech Synthesis khi phù hợp.
+- SQLite chạy trong trình duyệt hoặc giải pháp SQL sandbox tương đương.
+- LocalStorage hoặc IndexedDB để lưu tiến độ.
+
+Có thể thay đổi thư viện nếu có giải pháp tốt hơn.
+
+Không thêm dependency chỉ để triển khai một chức năng nhỏ có thể thực hiện bằng API chuẩn của trình duyệt.
+
+Không yêu cầu backend hoặc tài khoản người dùng nếu không thực sự cần thiết.
+
+</stack>
+
+<project_structure>
+
+Sử dụng kiến trúc module rõ ràng.
+
+Cấu trúc tham khảo:
+
+studylab-11/
+    index.html
+    package.json
+    vite.config.ts
+    src/
+        app/
+        components/
+        layouts/
+        pages/
+        styles/
+        hooks/
+        types/
+        utils/
+        data/
+            mathematics/
+            physics/
+            chemistry/
+            english/
+            biology/
+            informatics/
+        simulations/
+            mathematics/
+            physics/
+            chemistry/
+            biology/
+            informatics/
+        features/
+            lessons/
+            search/
+            flashcards/
+            practice/
+            exams/
+            progress/
+            notebook/
+            handbook/
+        assets/
+    public/
+    tests/
+    scripts/
+    docs/
+    dist/
+    README.md
+
+Được phép điều chỉnh cấu trúc nếu có lý do kỹ thuật hợp lí.
+
+Không dồn toàn bộ ứng dụng vào một file HTML hoặc một component khổng lồ.
+
+</project_structure>
+
+<content_schema>
+
+Xây dựng cấu trúc dữ liệu thống nhất cho:
+
+- Môn học.
+- Chương.
+- Bài học.
+- Chủ đề.
+- Định nghĩa.
+- Công thức.
+- Định lí.
+- Ví dụ.
+- Câu hỏi.
+- Lời giải.
+- Mức độ khó.
+- Nguồn tham khảo.
+- Mô phỏng.
+- Tiến độ.
+
+Tách dữ liệu kiến thức khỏi logic giao diện.
+
+Nội dung phải dễ chỉnh sửa mà không cần thay đổi mã nguồn UI.
+
+Mỗi câu hỏi có ID duy nhất, ổn định.
+
+</content_schema>
+
+<performance>
+
+- Lazy-load các mô phỏng nặng.
+- Không khởi tạo toàn bộ geometry engine khi mở trang chủ.
+- Tạm dừng animation không hiển thị.
+- Tối ưu đồ họa 3D.
+- Giải phóng tài nguyên khi đóng mô phỏng.
+- Không tải toàn bộ ngân hàng bài tập vào DOM cùng lúc.
+- Tối ưu tìm kiếm.
+- Không để giao diện bị giật khi thay đổi thông số.
+
+</performance>
+
+<offline_support>
+
+Website có thể sử dụng Internet trong quá trình nghiên cứu và phát triển.
+
+Sản phẩm hoàn chỉnh phải ưu tiên khả năng hoạt động offline.
+
+- Bundle thư viện cần thiết.
+- Lưu dữ liệu kiến thức cục bộ.
+- Lưu tài nguyên được phép sử dụng cục bộ.
+- Không phụ thuộc API key.
+- Không sử dụng dịch vụ AI trả phí.
+- Có thể triển khai PWA nếu phù hợp.
+- Cung cấp lệnh chạy local rõ ràng.
+- Cung cấp bản build production.
+
+Nếu một tính năng như phát âm phụ thuộc khả năng của trình duyệt hoặc hệ điều hành, phải cung cấp thông báo và phương án dự phòng phù hợp.
+
+</offline_support>
+
+<accessibility>
+
+- Semantic HTML.
+- Điều hướng bằng bàn phím.
+- Focus state rõ ràng.
+- Contrast đủ đọc.
+- ARIA khi cần thiết.
+- Responsive trên desktop, tablet và mobile.
+- Hỗ trợ giảm chuyển động.
+- Nội dung thay thế cho hình ảnh quan trọng.
+
+</accessibility>
+
+</technical_architecture>
+
+<research_and_sources>
+
+Được phép sử dụng Internet để nghiên cứu.
+
+Thứ tự ưu tiên nguồn:
+
+1. SGK chính thống.
+2. Chương trình và tài liệu chính thức của Bộ Giáo dục và Đào tạo.
+3. Nhà xuất bản Giáo dục Việt Nam.
+4. Kế hoạch dạy học và đề cương của các trường THPT.
+5. Tài liệu giáo dục đáng tin cậy.
+6. Tài liệu khoa học và kỹ thuật phù hợp.
+
+Đối chiếu nội dung theo đúng bộ Kết nối tri thức với cuộc sống.
+
+Đối với Tiếng Anh, sử dụng Global Success 11.
+
+Đối với thuật toán, tham khảo tài liệu thuật toán đáng tin cậy và kiểm chứng bằng chương trình thực tế.
+
+Không bịa đặt:
+
+- Nguồn tham khảo.
+- Số trang.
+- Nội dung SGK.
+- Công thức.
+- Cấu trúc đề thi.
+- Kết quả kiểm thử.
+
+Tìm kiếm hình ảnh minh họa khi thực sự cần thiết.
+
+Ưu tiên tự xây dựng SVG, Canvas, sơ đồ và mô hình 3D đối với kiến thức cần độ chính xác cao.
+
+Chỉ sử dụng hình ảnh có quyền sử dụng phù hợp, ghi nguồn và giấy phép khi cần.
+
+Không sao chép nguyên văn hàng loạt nội dung SGK, sách bài tập hoặc đề thi có bản quyền.
+
+</research_and_sources>
+
+<quality_assurance>
+
+<academic_validation>
+
+Kiểm tra riêng từng môn.
+
+Toán:
+
+- Công thức.
+- Điều kiện xác định.
+- Các bước biến đổi.
+- Giả thiết định lí.
+- Hình vẽ.
+- Đáp án.
+
+Vật lí:
+
+- Đơn vị.
+- Dấu.
+- Điều kiện áp dụng.
+- Đồ thị.
+- Quan hệ pha.
+- Mô hình mô phỏng.
+- Kết quả tính toán.
+
+Hóa học:
+
+- Phương trình hóa học.
+- Bảo toàn nguyên tố.
+- Bảo toàn điện tích.
+- Số oxi hóa.
+- Cân bằng.
+- pH.
+- Công thức phân tử và cấu tạo.
+
+Sinh học:
+
+- Cơ chế sinh học.
+- Thuật ngữ.
+- Các giai đoạn của quá trình.
+- Hình minh họa.
+- Quan hệ nguyên nhân – kết quả.
+
+Tiếng Anh:
+
+- Chính tả.
+- Ngữ pháp.
+- IPA.
+- Ngữ cảnh.
+- Tính duy nhất của đáp án.
+- Giải thích phương án sai.
+
+Tin học:
+
+- Thuật toán.
+- Độ phức tạp.
+- Điều kiện áp dụng.
+- Code.
+- Test.
+- Trạng thái trực quan hóa.
+- Truy vấn SQL.
+
+</academic_validation>
+
+<software_validation>
+
+Kiểm tra:
+
+- Build production.
+- Lỗi TypeScript.
+- Lỗi JavaScript.
+- Console errors.
+- Điều hướng.
+- Tìm kiếm.
+- Lưu tiến độ.
+- Flashcards.
+- Ngân hàng bài tập.
+- Hệ thống thi thử.
+- Các cơ chế chấm điểm.
+- Tất cả mô phỏng.
+- Responsive layout.
+- Dark Mode.
+- Light Mode.
+- Khả năng hoạt động offline.
+
+Viết unit tests cho các hàm tính toán quan trọng.
+
+Viết integration tests cho các quy trình học tập chính.
+
+Sử dụng Playwright hoặc công cụ browser automation tương đương để kiểm thử giao diện thực tế.
+
+</software_validation>
+
+<visual_validation>
+
+Chụp screenshot các màn hình quan trọng:
+
+- Trang chủ.
+- Trang bài học.
+- Một bài học của mỗi môn.
+- Geometry Lab.
+- Physics Lab.
+- Chemistry Lab.
+- Biology Lab.
+- English Flashcards.
+- Graph Algorithm Visualizer.
+- Practice Mode.
+- Exam Mode.
+- Exam Results.
+- Mobile layout.
+
+Kiểm tra trực tiếp:
+
+- Typography.
+- Spacing.
+- Contrast.
+- Alignment.
+- Visual hierarchy.
+- Overflow.
+- Chất lượng đồ họa.
+- Tính nhất quán.
+
+Chủ động sửa lỗi và kiểm tra lại.
+
+Không chỉ đánh giá giao diện bằng việc đọc source code.
+
+</visual_validation>
+
+</quality_assurance>
+
+<execution_workflow>
+
+<phase id="1" name="Curriculum Research">
+
+- Xác minh mục lục chương trình.
+- Xác định phạm vi học kì I.
+- Lập bảng bao phủ kiến thức.
+- Xác định kiến thức bắt buộc và mở rộng.
+- Ghi nguồn tham khảo.
+- Xác định những phần chưa đủ thông tin.
+
+</phase>
+
+<phase id="2" name="Architecture and Design">
+
+- Xây dựng kiến trúc ứng dụng.
+- Thiết kế content schema.
+- Thiết kế component system.
+- Xây dựng design tokens.
+- Thiết kế navigation.
+- Xây dựng các màn hình mẫu.
+- Kiểm tra chất lượng thị giác trước khi nhân rộng.
+
+</phase>
+
+<phase id="3" name="Content Development">
+
+- Biên soạn toàn bộ kiến thức.
+- Tạo hình minh họa.
+- Viết ví dụ có lời giải.
+- Xây dựng khoảng 420 câu hỏi.
+- Kiểm chứng nội dung theo từng môn.
+- Hoàn thiện sổ tay và sơ đồ kiến thức.
+
+</phase>
+
+<phase id="4" name="Interactive Development">
+
+- Xây dựng các simulation engine.
+- Triển khai công cụ Toán và Vật lí.
+- Triển khai công cụ Hóa và Sinh.
+- Triển khai công cụ học tiếng Anh.
+- Triển khai thuật toán đồ thị và SQL sandbox.
+- Kiểm tra tính đúng đắn của mô hình.
+
+</phase>
+
+<phase id="5" name="Learning Systems">
+
+- Practice Mode.
+- Exam Mode.
+- Flashcards.
+- Global Search.
+- Mistake Notebook.
+- Progress Dashboard.
+- Quick Review.
+- Lưu trữ dữ liệu cục bộ.
+
+</phase>
+
+<phase id="6" name="Testing and Refinement">
+
+- Academic validation.
+- Unit testing.
+- Integration testing.
+- Browser testing.
+- Visual QA.
+- Performance optimization.
+- Accessibility review.
+- Offline testing.
+- Sửa lỗi.
+
+</phase>
+
+<phase id="7" name="Delivery">
+
+- Build production.
+- Hoàn thiện tài liệu.
+- Tổng kết tính năng.
+- Báo cáo mức độ bao phủ.
+- Báo cáo các giới hạn còn tồn tại.
+
+</phase>
+
+</execution_workflow>
+
+<context_and_token_management>
+
+Dự án có phạm vi lớn, không được giữ toàn bộ trạng thái triển khai trong một cuộc hội thoại hoặc một file duy nhất.
+
+Tạo và duy trì các file:
+
+- AGENTS.md
+- PLAN.md
+- PROGRESS.md
+- CURRICULUM_MATRIX.md
+- DESIGN_SYSTEM.md
+- SOURCES.md
+- QA_REPORT.md
+
+PLAN.md ghi các giai đoạn và công việc cần thực hiện.
+
+PROGRESS.md ghi:
+
+- Công việc đã hoàn thành.
+- Công việc đang thực hiện.
+- Công việc chưa thực hiện.
+- File đã thay đổi.
+- Kết quả kiểm thử.
+- Các vấn đề còn tồn tại.
+
+CURRICULUM_MATRIX.md theo dõi:
+
+- Từng chương.
+- Từng bài.
+- Kiến thức đã biên soạn.
+- Ví dụ.
+- Mô phỏng.
+- Số câu hỏi.
+- Trạng thái kiểm chứng.
+
+Sau mỗi giai đoạn quan trọng, cập nhật tài liệu trạng thái.
+
+Khi context được làm mới hoặc thu gọn, đọc lại các file trạng thái để tiếp tục triển khai nhất quán.
+
+Không liên tục đọc lại toàn bộ source code nếu chỉ cần kiểm tra một module.
+
+Không viết lại nội dung đã hoàn thành mà không có lý do.
+
+Không dùng việc tiết kiệm token làm lý do loại bỏ kiến thức hoặc giảm chất lượng kiểm thử.
+
+</context_and_token_management>
+
+<acceptance_criteria>
+
+Chỉ coi dự án hoàn thành khi:
+
+- Có đầy đủ sáu môn học.
+- Đúng phạm vi kiến thức đã xác định.
+- Nội dung dễ hiểu, có cấu trúc và chính xác.
+- Có ba tầng kiến thức.
+- Có khoảng 70 bài tập mỗi môn.
+- Tất cả bài tập có lời giải.
+- Có hệ thống thi thử.
+- Có công cụ ôn nhanh.
+- Có sổ tay kiến thức.
+- Có hệ thống lưu câu sai.
+- Có tìm kiếm toàn cục.
+- Có mô phỏng tương tác phù hợp với từng môn.
+- Thuật toán đồ thị được kiểm chứng.
+- Không có chức năng giả.
+- Không có nội dung placeholder.
+- Không có lỗi build chưa xử lí.
+- Giao diện responsive.
+- Có Light Mode và Dark Mode.
+- Có bản build sử dụng được.
+- Có tài liệu hướng dẫn.
+- Có báo cáo QA minh bạch.
+
+Nếu một yêu cầu chưa hoàn thành, phải ghi rõ trạng thái thay vì tuyên bố hoàn thành toàn bộ.
+
+</acceptance_criteria>
+
+<final_deliverables>
+
+Bàn giao:
+
+1. Toàn bộ source code.
+2. Website production build trong dist/.
+3. README.md.
+4. AGENTS.md.
+5. PLAN.md.
+6. PROGRESS.md.
+7. CURRICULUM_MATRIX.md.
+8. DESIGN_SYSTEM.md.
+9. SOURCES.md.
+10. QA_REPORT.md.
+11. Các test cần thiết.
+12. Screenshot kiểm thử giao diện.
+
+README phải giải thích:
+
+- Cách cài đặt.
+- Cách chạy local.
+- Cách build.
+- Cách sử dụng offline.
+- Cấu trúc dự án.
+- Cách chỉnh sửa nội dung.
+- Những giới hạn thực tế.
+
+</final_deliverables>
+
+<execution_directive>
+
+Hãy trực tiếp nghiên cứu, thiết kế, lập trình, kiểm thử và hoàn thiện sản phẩm trong workspace hiện tại.
+
+Không chỉ đưa ra kế hoạch.
+
+Không chỉ xây dựng landing page.
+
+Không chỉ triển khai một môn làm mẫu rồi để trống năm môn còn lại.
+
+Không tạo skeleton giả vờ hoàn chỉnh.
+
+Không đánh dấu công việc hoàn thành nếu chưa thực hiện.
+
+Ưu tiên nội dung chính xác và dễ hiểu trước, sau đó mới hoàn thiện tính năng và thiết kế.
+
+Mọi quyết định kỹ thuật hoặc phạm vi được đưa ra khi thiếu thông tin phải được ghi lại trong tài liệu dự án.
+
+Mục tiêu cuối cùng là tạo ra một công cụ ôn thi học kì I thực sự có giá trị sử dụng đối với học sinh lớp 11.
+
+</execution_directive>
+
+</project>
