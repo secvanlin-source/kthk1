@@ -1,5 +1,10 @@
-Read relevant section of SPEC.txt. Pure offline classic JS scripts wrapped in IIFE. Subject ids math physics chemistry english biology informatics. Shared interface for each id:
-src/data/ID.js calls register('ID',lessons,questions)
-lessons array of objects {id:'uniqueWithinSubject',chapter:'chapter name',title:'...',intro:'...',core:'...',method:'...',example:'...',trap:'...',advanced:'...',lab:'labKey',formula:'...'} all plain text incl newlines, formula can be key takeaway. Optional extra field html trusted markup e.g. code escaped. 
-questions array of objects {id:'uniqueWithinSubject',lesson:'lessonId',level:1 through 4,type:'Trắc nghiệm' or 'Đúng/sai' or 'Tự luận' or other Vietnamese string, q:'prompt', options:['...','...'], answer:'correct option text',hint:'...',solution:'...'} plain text. options optional, omit for typed answer (answer string, | separated aliases allowed for typed) or Tự luận (manual). 
-src/labs/ID.js calls lab('ID','labKey','Vietnamese name', (el)=>{el.innerHTML=...; optional return cleanup function}). Can register many. Global esc(value) for escaping. CSS global button input select textarea table pre details h2 h3 p styled. .row flex wrap gap 12 align center, .grid auto grid, .primary accent button. vars --paper --ink --muted --line --accent --bg. Keep responsive within 320px. Scope CSS. No dependencies. Document sources and validation in ID.md. No direct library upload of modules, delivered via root ZIP. Use Set-Content -Encoding utf8. No changes to other files. Test syntax node --check. 
+STUDYLAB 11 v2.0 (Full Academic Year — HK1 + HK2 + Cả năm). Pure offline classic JS scripts wrapped in IIFE, no bundler required.
+Subject IDs: math, physics, chemistry, english, biology, informatics.
+Shared interface:
+- HK1 modules live in src/data/<id>.js (preserved intact, defaultSem = 1).
+- HK2 modules live in src/data/<id>2.js and call register('<id>', lessons, questions, 2).
+- Extra Graph Algorithms (8 algorithms, lab === 'graph') receive sem = 0, extra = true and are accessible from all semesters via #algo.
+- Labs live in src/labs/<id>.js and src/labs/<id>2.js calling lab('<id>', 'labKey', 'Vietnamese title', (el)=>{...; optional cleanup}, sem).
+- Build order in build.js uses .sort() so HK1 scripts always load before HK2 scripts.
+- localStorage.study11 uses versioned schema (ver: 2) via migrateDB(); never reset or break old lesson/question keys.
+- Run node build.js, node tests/check.js, node tests/ui.js, node tests/flows.js after edits. Keep Vietnamese titles on Cambria/Noto Serif/Times New Roman (avoid standalone Georgia). Keep responsive within 390px and zero console/page errors.
